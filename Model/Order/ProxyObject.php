@@ -307,12 +307,12 @@ class ProxyObject
 
     public function isTaxModeNone(): bool
     {
-        return false;
+        return (bool)$this->orderInformation->getWithoutTax();
     }
 
     public function isTaxModeChannel(): bool
     {
-        return true;
+        return !$this->isTaxModeNone();
     }
 
     public function isTaxModeMagento(): bool

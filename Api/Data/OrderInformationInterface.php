@@ -16,6 +16,7 @@ interface OrderInformationInterface
     public const SHIPPING_INFORMATION = 'shipping_information';
     public const TAX = 'tax';
     public const TOTALS = 'totals';
+    public const WITHOUT_TAX = 'without_tax';
 
     /**
      * Returns order items
@@ -168,4 +169,19 @@ interface OrderInformationInterface
      * @return \M2E\M2ECloudMagentoConnector\Api\Data\TotalsInterface|null
      */
     public function getTotals();
+
+    /**
+     * Set flag: do not apply any taxes to the order (optional)
+     *
+     * @param bool|null $withoutTax
+     *
+     * @return $this
+     */
+    public function setWithoutTax($withoutTax);
+
+    /**
+     * Returns flag: do not apply any taxes to the order
+     * @return bool|null
+     */
+    public function getWithoutTax();
 }

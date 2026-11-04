@@ -168,4 +168,20 @@ class OrderInformation extends \Magento\Framework\DataObject implements OrderInf
     {
         return $this->getData(self::TOTALS);
     }
+
+    /**
+     * {@inheritdoc}
+     */
+    public function setWithoutTax($withoutTax)
+    {
+        return $this->setData(self::WITHOUT_TAX, $withoutTax);
+    }
+
+    /**
+     * {@inheritdoc}
+     */
+    public function getWithoutTax()
+    {
+        return $this->getData(self::WITHOUT_TAX);
+    }
 }

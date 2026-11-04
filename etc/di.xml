@@ -29,6 +29,11 @@
     <preference for="M2E\M2ECloudMagentoConnector\Api\OrderManagementInterface"
                 type="M2E\M2ECloudMagentoConnector\Model\OrderManagement"/>
 
+    <type name="Magento\Framework\App\Config">
+        <plugin name="m2e_connector_plugin_order_magento_framework_app_config"
+                type="M2E\M2ECloudMagentoConnector\Plugin\Order\Magento\Framework\App\Config"/>
+    </type>
+
     <!-- Module list info -->
     <preference for="M2E\M2ECloudMagentoConnector\Api\ModuleInfoInterface"
                 type="M2E\M2ECloudMagentoConnector\Model\ModuleInfoProvider"/>
